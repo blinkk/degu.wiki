@@ -23,3 +23,12 @@
 - content
 - nav
 
+# Elements
+- eyebrow
+- title
+- subtitle
+- body
+- description
+- arrow
+- link
+- cta
